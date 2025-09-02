@@ -23,8 +23,8 @@ public class EmailService {
 
     @Value("${spring.mail.username}")
     private String fromEmail;
-    //private final String salesEmail = "sales@growbeyondglobal.com";
-    private final String salesEmail = "byamakeshpalei@gmail.com";
+    private final String salesEmail = "sales@growbeyondglobal.com";
+    //private final String salesEmail = "byamakeshpalei@gmail.com";
     public EmailService(JavaMailSender mailSender) {
         this.mailSender = mailSender;
     }
